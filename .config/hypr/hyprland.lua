@@ -152,7 +152,7 @@ hl.bind(mainMod .. " + U", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + A", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + O", hl.dsp.layout("togglesplit"))
-hl.bind(mainMod .. " + I", hl.dsp.window.fullscreen("maximized", "toggle"))
+hl.bind(mainMod .. " + I", hl.dsp.window.fullscreen("maximized"))
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("kitty --override font_size=7 --title info-btop bash -c \"btop\""))
 hl.bind("Print", hl.dsp.exec_cmd("grim -g \"$(slurp)\" - | wl-copy"))
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("kitty bash -c \"nvim ~/notes/todo.txt\""))
@@ -199,7 +199,7 @@ hl.config({
         kb_layout = "us",
         kb_variant = "",
         kb_model = "",
-        kb_options = "caps:swapescape,altwin:swap_lalt_lwin",
+        kb_options = "",
         kb_rules = "",
         follow_mouse = 1,
         accel_profile = "flat",
